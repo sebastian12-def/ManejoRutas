@@ -10,6 +10,7 @@ function Navbar() {
           <li><NavLink to="/servicios">Servicios</NavLink></li>
           <li><NavLink to="/portafolio">Portafolio</NavLink></li>
           <li><NavLink to="/soporte">Soporte</NavLink></li>
+          <li><NavLink to="/proyectos/123">Detalle del Producto 123</NavLink></li>
         </ul>
       </nav>
     </div>
